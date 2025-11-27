@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anniversary Website 🎉
 
-## Getting Started
+Website anniversary interaktif yang menampilkan galeri foto, kenangan, puzzle, dan surat spesial.
 
-First, run the development server:
+## Fitur
+
+- 📸 Galeri foto otomatis
+- 💭 Koleksi kenangan
+- 🧩 Puzzle interaktif
+- 💌 Surat spesial
+
+## Instalasi
+
+### 1. Install Dependencies
+
+```bash
+npm install
+```
+
+### 2. Konfigurasi Environment
+
+Copy file environment example:
+
+```bash
+cp .env.example .env.local
+```
+
+Lalu edit file `.env.local` dan sesuaikan `APP_KEY` dengan kebutuhan kamu:
+
+```env
+APP_KEY=111124
+```
+
+> **Note:** Ganti 6 angka di `APP_KEY` sesuai dengan preferensi kamu (misalnya tanggal anniversary).
+
+### 3. Jalankan Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) di browser kamu.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Cara Penggunaan
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Website ini bekerja secara otomatis dengan membaca foto dari folder yang tersedia. Kamu hanya perlu menambahkan foto ke folder yang sesuai:
 
-## Learn More
+### Struktur Folder
 
-To learn more about Next.js, take a look at the following resources:
+```
+/public
+  /images
+    /gallery    # Untuk foto galeri umum
+    /memories   # Untuk foto kenangan spesial
+    /puzzle     # Untuk foto puzzle
+    /surat      # Untuk gambar/foto surat
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Menambahkan Foto
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Siapkan foto yang ingin ditampilkan
+2. Masukkan foto ke folder yang sesuai di `/public/images/[nama-folder]`
+3. Foto akan **otomatis tampil** di website tanpa perlu konfigurasi tambahan!
 
-## Deploy on Vercel
+**Format foto yang didukung:** JPG, JPEG, PNG, GIF, WEBP
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Build untuk Production
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npm start
+```
+
+## Catatan
+
+- Pastikan ukuran foto tidak terlalu besar untuk performa optimal
+- Website akan otomatis mendeteksi semua foto di folder yang telah ditentukan
+- Tidak perlu mengubah kode untuk menambah/mengurangi foto
