@@ -1,5 +1,6 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 "use client";
+
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import GradientButton from "@/components/GradientButton";
@@ -62,7 +63,7 @@ export default function LoginPage() {
           Anniversary Lock
         </h1>
         <p className="text-gray-600 sm:text-sm text-xs mt-3 font-sans font-light text-center max-w-xs">
-          Buka kunci dengan tanggal Anniversary kita sayang 💕
+          Buka kunci dengan tanggal Anniversary kita 💕
         </p>
 
         <form
